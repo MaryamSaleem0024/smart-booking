@@ -1,0 +1,84 @@
+E:\AH\SmartSolution\SmartSolution.Domain\bin\Debug\net8.0\SmartSolution.Domain.deps.json
+E:\AH\SmartSolution\SmartSolution.Domain\bin\Debug\net8.0\SmartSolution.Domain.dll
+E:\AH\SmartSolution\SmartSolution.Domain\bin\Debug\net8.0\SmartSolution.Domain.pdb
+E:\AH\SmartSolution\SmartSolution.Domain\obj\Debug\net8.0\SmartSolution.Domain.GeneratedMSBuildEditorConfig.editorconfig
+E:\AH\SmartSolution\SmartSolution.Domain\obj\Debug\net8.0\SmartSolution.Domain.AssemblyInfoInputs.cache
+E:\AH\SmartSolution\SmartSolution.Domain\obj\Debug\net8.0\SmartSolution.Domain.AssemblyInfo.cs
+E:\AH\SmartSolution\SmartSolution.Domain\obj\Debug\net8.0\SmartSolution.Domain.csproj.CoreCompileInputs.cache
+E:\AH\SmartSolution\SmartSolution.Domain\obj\Debug\net8.0\SmartSolution.Domain.sourcelink.json
+E:\AH\SmartSolution\SmartSolution.Domain\obj\Debug\net8.0\SmartSolution.Domain.dll
+E:\AH\SmartSolution\SmartSolution.Domain\obj\Debug\net8.0\refint\SmartSolution.Domain.dll
+E:\AH\SmartSolution\SmartSolution.Domain\obj\Debug\net8.0\SmartSolution.Domain.pdb
+E:\AH\SmartSolution\SmartSolution.Domain\obj\Debug\net8.0\ref\SmartSolution.Domain.dll
+E:\AH\SmartSolutionInternal\SmartSolution.Domain\bin\Debug\net8.0\SmartSolution.Domain.deps.json
+E:\AH\SmartSolutionInternal\SmartSolution.Domain\bin\Debug\net8.0\SmartSolution.Domain.dll
+E:\AH\SmartSolutionInternal\SmartSolution.Domain\bin\Debug\net8.0\SmartSolution.Domain.pdb
+E:\AH\SmartSolutionInternal\SmartSolution.Domain\obj\Debug\net8.0\SmartSolution.Domain.GeneratedMSBuildEditorConfig.editorconfig
+E:\AH\SmartSolutionInternal\SmartSolution.Domain\obj\Debug\net8.0\SmartSolution.Domain.AssemblyInfoInputs.cache
+E:\AH\SmartSolutionInternal\SmartSolution.Domain\obj\Debug\net8.0\SmartSolution.Domain.AssemblyInfo.cs
+E:\AH\SmartSolutionInternal\SmartSolution.Domain\obj\Debug\net8.0\SmartSolution.Domain.csproj.CoreCompileInputs.cache
+E:\AH\SmartSolutionInternal\SmartSolution.Domain\obj\Debug\net8.0\SmartSolution.Domain.sourcelink.json
+E:\AH\SmartSolutionInternal\SmartSolution.Domain\obj\Debug\net8.0\SmartSolution.Domain.dll
+E:\AH\SmartSolutionInternal\SmartSolution.Domain\obj\Debug\net8.0\refint\SmartSolution.Domain.dll
+E:\AH\SmartSolutionInternal\SmartSolution.Domain\obj\Debug\net8.0\SmartSolution.Domain.pdb
+E:\AH\SmartSolutionInternal\SmartSolution.Domain\obj\Debug\net8.0\ref\SmartSolution.Domain.dll
+E:\AH\SmartSolutionInternalPlus\SmartSolution.Domain\bin\Debug\net8.0\SmartSolution.Domain.deps.json
+E:\AH\SmartSolutionInternalPlus\SmartSolution.Domain\bin\Debug\net8.0\SmartSolution.Domain.dll
+E:\AH\SmartSolutionInternalPlus\SmartSolution.Domain\bin\Debug\net8.0\SmartSolution.Domain.pdb
+E:\AH\SmartSolutionInternalPlus\SmartSolution.Domain\obj\Debug\net8.0\SmartSolution.Domain.GeneratedMSBuildEditorConfig.editorconfig
+E:\AH\SmartSolutionInternalPlus\SmartSolution.Domain\obj\Debug\net8.0\SmartSolution.Domain.AssemblyInfoInputs.cache
+E:\AH\SmartSolutionInternalPlus\SmartSolution.Domain\obj\Debug\net8.0\SmartSolution.Domain.AssemblyInfo.cs
+E:\AH\SmartSolutionInternalPlus\SmartSolution.Domain\obj\Debug\net8.0\SmartSolution.Domain.csproj.CoreCompileInputs.cache
+E:\AH\SmartSolutionInternalPlus\SmartSolution.Domain\obj\Debug\net8.0\SmartSolution.Domain.sourcelink.json
+E:\AH\SmartSolutionInternalPlus\SmartSolution.Domain\obj\Debug\net8.0\SmartSolution.Domain.dll
+E:\AH\SmartSolutionInternalPlus\SmartSolution.Domain\obj\Debug\net8.0\refint\SmartSolution.Domain.dll
+E:\AH\SmartSolutionInternalPlus\SmartSolution.Domain\obj\Debug\net8.0\SmartSolution.Domain.pdb
+E:\AH\SmartSolutionInternalPlus\SmartSolution.Domain\obj\Debug\net8.0\ref\SmartSolution.Domain.dll
+E:\AH\SmartSolutionInternalPlus - Copy\SmartSolution.Domain\bin\Debug\net8.0\SmartSolution.Domain.deps.json
+E:\AH\SmartSolutionInternalPlus - Copy\SmartSolution.Domain\bin\Debug\net8.0\SmartSolution.Domain.dll
+E:\AH\SmartSolutionInternalPlus - Copy\SmartSolution.Domain\bin\Debug\net8.0\SmartSolution.Domain.pdb
+E:\AH\SmartSolutionInternalPlus - Copy\SmartSolution.Domain\obj\Debug\net8.0\SmartSolution.Domain.GeneratedMSBuildEditorConfig.editorconfig
+E:\AH\SmartSolutionInternalPlus - Copy\SmartSolution.Domain\obj\Debug\net8.0\SmartSolution.Domain.AssemblyInfoInputs.cache
+E:\AH\SmartSolutionInternalPlus - Copy\SmartSolution.Domain\obj\Debug\net8.0\SmartSolution.Domain.AssemblyInfo.cs
+E:\AH\SmartSolutionInternalPlus - Copy\SmartSolution.Domain\obj\Debug\net8.0\SmartSolution.Domain.csproj.CoreCompileInputs.cache
+E:\AH\SmartSolutionInternalPlus - Copy\SmartSolution.Domain\obj\Debug\net8.0\SmartSolution.Domain.sourcelink.json
+E:\AH\SmartSolutionInternalPlus - Copy\SmartSolution.Domain\obj\Debug\net8.0\SmartSolution.Domain.dll
+E:\AH\SmartSolutionInternalPlus - Copy\SmartSolution.Domain\obj\Debug\net8.0\refint\SmartSolution.Domain.dll
+E:\AH\SmartSolutionInternalPlus - Copy\SmartSolution.Domain\obj\Debug\net8.0\SmartSolution.Domain.pdb
+E:\AH\SmartSolutionInternalPlus - Copy\SmartSolution.Domain\obj\Debug\net8.0\ref\SmartSolution.Domain.dll
+C:\Users\ATTIQ\OneDrive\New folder\OneDrive\Desktop\FYP\SmartSolutionInternalPlus - Copy\SmartSolution.Domain\bin\Debug\net8.0\SmartSolution.Domain.deps.json
+C:\Users\ATTIQ\OneDrive\New folder\OneDrive\Desktop\FYP\SmartSolutionInternalPlus - Copy\SmartSolution.Domain\bin\Debug\net8.0\SmartSolution.Domain.dll
+C:\Users\ATTIQ\OneDrive\New folder\OneDrive\Desktop\FYP\SmartSolutionInternalPlus - Copy\SmartSolution.Domain\bin\Debug\net8.0\SmartSolution.Domain.pdb
+C:\Users\ATTIQ\OneDrive\New folder\OneDrive\Desktop\FYP\SmartSolutionInternalPlus - Copy\SmartSolution.Domain\obj\Debug\net8.0\SmartSolution.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ATTIQ\OneDrive\New folder\OneDrive\Desktop\FYP\SmartSolutionInternalPlus - Copy\SmartSolution.Domain\obj\Debug\net8.0\SmartSolution.Domain.AssemblyInfoInputs.cache
+C:\Users\ATTIQ\OneDrive\New folder\OneDrive\Desktop\FYP\SmartSolutionInternalPlus - Copy\SmartSolution.Domain\obj\Debug\net8.0\SmartSolution.Domain.AssemblyInfo.cs
+C:\Users\ATTIQ\OneDrive\New folder\OneDrive\Desktop\FYP\SmartSolutionInternalPlus - Copy\SmartSolution.Domain\obj\Debug\net8.0\SmartSolution.Domain.csproj.CoreCompileInputs.cache
+C:\Users\ATTIQ\OneDrive\New folder\OneDrive\Desktop\FYP\SmartSolutionInternalPlus - Copy\SmartSolution.Domain\obj\Debug\net8.0\SmartSolution.Domain.sourcelink.json
+C:\Users\ATTIQ\OneDrive\New folder\OneDrive\Desktop\FYP\SmartSolutionInternalPlus - Copy\SmartSolution.Domain\obj\Debug\net8.0\SmartSolution.Domain.dll
+C:\Users\ATTIQ\OneDrive\New folder\OneDrive\Desktop\FYP\SmartSolutionInternalPlus - Copy\SmartSolution.Domain\obj\Debug\net8.0\refint\SmartSolution.Domain.dll
+C:\Users\ATTIQ\OneDrive\New folder\OneDrive\Desktop\FYP\SmartSolutionInternalPlus - Copy\SmartSolution.Domain\obj\Debug\net8.0\SmartSolution.Domain.pdb
+C:\Users\ATTIQ\OneDrive\New folder\OneDrive\Desktop\FYP\SmartSolutionInternalPlus - Copy\SmartSolution.Domain\obj\Debug\net8.0\ref\SmartSolution.Domain.dll
+C:\Users\ATTIQ\OneDrive\New folder\OneDrive\Desktop\FYP\SmartSolutionInternalPlus\SmartSolution.Domain\bin\Debug\net8.0\SmartSolution.Domain.deps.json
+C:\Users\ATTIQ\OneDrive\New folder\OneDrive\Desktop\FYP\SmartSolutionInternalPlus\SmartSolution.Domain\bin\Debug\net8.0\SmartSolution.Domain.dll
+C:\Users\ATTIQ\OneDrive\New folder\OneDrive\Desktop\FYP\SmartSolutionInternalPlus\SmartSolution.Domain\bin\Debug\net8.0\SmartSolution.Domain.pdb
+C:\Users\ATTIQ\OneDrive\New folder\OneDrive\Desktop\FYP\SmartSolutionInternalPlus\SmartSolution.Domain\obj\Debug\net8.0\SmartSolution.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ATTIQ\OneDrive\New folder\OneDrive\Desktop\FYP\SmartSolutionInternalPlus\SmartSolution.Domain\obj\Debug\net8.0\SmartSolution.Domain.AssemblyInfoInputs.cache
+C:\Users\ATTIQ\OneDrive\New folder\OneDrive\Desktop\FYP\SmartSolutionInternalPlus\SmartSolution.Domain\obj\Debug\net8.0\SmartSolution.Domain.AssemblyInfo.cs
+C:\Users\ATTIQ\OneDrive\New folder\OneDrive\Desktop\FYP\SmartSolutionInternalPlus\SmartSolution.Domain\obj\Debug\net8.0\SmartSolution.Domain.csproj.CoreCompileInputs.cache
+C:\Users\ATTIQ\OneDrive\New folder\OneDrive\Desktop\FYP\SmartSolutionInternalPlus\SmartSolution.Domain\obj\Debug\net8.0\SmartSolution.Domain.sourcelink.json
+C:\Users\ATTIQ\OneDrive\New folder\OneDrive\Desktop\FYP\SmartSolutionInternalPlus\SmartSolution.Domain\obj\Debug\net8.0\SmartSolution.Domain.dll
+C:\Users\ATTIQ\OneDrive\New folder\OneDrive\Desktop\FYP\SmartSolutionInternalPlus\SmartSolution.Domain\obj\Debug\net8.0\refint\SmartSolution.Domain.dll
+C:\Users\ATTIQ\OneDrive\New folder\OneDrive\Desktop\FYP\SmartSolutionInternalPlus\SmartSolution.Domain\obj\Debug\net8.0\SmartSolution.Domain.pdb
+C:\Users\ATTIQ\OneDrive\New folder\OneDrive\Desktop\FYP\SmartSolutionInternalPlus\SmartSolution.Domain\obj\Debug\net8.0\ref\SmartSolution.Domain.dll
+C:\Users\ATTIQ\OneDrive\New folder\OneDrive\Desktop\SmartSolutionInternalPlus\SmartSolution.Domain\bin\Debug\net8.0\SmartSolution.Domain.deps.json
+C:\Users\ATTIQ\OneDrive\New folder\OneDrive\Desktop\SmartSolutionInternalPlus\SmartSolution.Domain\bin\Debug\net8.0\SmartSolution.Domain.dll
+C:\Users\ATTIQ\OneDrive\New folder\OneDrive\Desktop\SmartSolutionInternalPlus\SmartSolution.Domain\bin\Debug\net8.0\SmartSolution.Domain.pdb
+C:\Users\ATTIQ\OneDrive\New folder\OneDrive\Desktop\SmartSolutionInternalPlus\SmartSolution.Domain\obj\Debug\net8.0\SmartSolution.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ATTIQ\OneDrive\New folder\OneDrive\Desktop\SmartSolutionInternalPlus\SmartSolution.Domain\obj\Debug\net8.0\SmartSolution.Domain.AssemblyInfoInputs.cache
+C:\Users\ATTIQ\OneDrive\New folder\OneDrive\Desktop\SmartSolutionInternalPlus\SmartSolution.Domain\obj\Debug\net8.0\SmartSolution.Domain.AssemblyInfo.cs
+C:\Users\ATTIQ\OneDrive\New folder\OneDrive\Desktop\SmartSolutionInternalPlus\SmartSolution.Domain\obj\Debug\net8.0\SmartSolution.Domain.csproj.CoreCompileInputs.cache
+C:\Users\ATTIQ\OneDrive\New folder\OneDrive\Desktop\SmartSolutionInternalPlus\SmartSolution.Domain\obj\Debug\net8.0\SmartSolution.Domain.sourcelink.json
+C:\Users\ATTIQ\OneDrive\New folder\OneDrive\Desktop\SmartSolutionInternalPlus\SmartSolution.Domain\obj\Debug\net8.0\SmartSolution.Domain.dll
+C:\Users\ATTIQ\OneDrive\New folder\OneDrive\Desktop\SmartSolutionInternalPlus\SmartSolution.Domain\obj\Debug\net8.0\refint\SmartSolution.Domain.dll
+C:\Users\ATTIQ\OneDrive\New folder\OneDrive\Desktop\SmartSolutionInternalPlus\SmartSolution.Domain\obj\Debug\net8.0\SmartSolution.Domain.pdb
+C:\Users\ATTIQ\OneDrive\New folder\OneDrive\Desktop\SmartSolutionInternalPlus\SmartSolution.Domain\obj\Debug\net8.0\ref\SmartSolution.Domain.dll
